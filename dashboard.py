@@ -462,8 +462,7 @@ elif page == "🧠  Phase 3 — DL Agent":
      ┌─────┴─────┐
      │  Encoder  │  × 3 layers
      │  MHA(8h)  │  Multi-Head Attention
-     │  LayerNorm│
-     │  FFN      │
+     │        │
      └─────┬─────┘
            │ embeddings (B, N, 128)
            ▼
